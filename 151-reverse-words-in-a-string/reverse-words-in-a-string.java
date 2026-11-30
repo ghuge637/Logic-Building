@@ -1,6 +1,7 @@
 class Solution {
     public String reverseWords(String s) {
         s = s.trim();
+        if(s.length()==0) return "";
         String[] arr = s.split("\\s+");
         int left = 0, right = arr.length-1;
         while(left < right){
