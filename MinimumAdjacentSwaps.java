@@ -123,7 +123,7 @@
 
 import java.util.*;
 
-class Codec{
+class MinimumAdjacentSwaps{
     
     public static void main(String[] args){
         String st = "11011";
