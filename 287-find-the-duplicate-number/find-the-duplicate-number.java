@@ -3,11 +3,11 @@ class Solution {
         
         boolean[] arr = new boolean[nums.length];
 
-        for(int i = 0; i<nums.length; i++){
-            if(arr[nums[i]]){
-                return nums[i];
+        for(int i : nums){
+            if(arr[i]){
+                return i;
             }
-            arr[nums[i]] = true;
+            arr[i] = true;
         }
 
         return -1;
