@@ -10,6 +10,6 @@ class Solution {
             number /= 10;
         }
 
-        return reversed==x ? true:false;
+        return reversed==x;
     }
 }
